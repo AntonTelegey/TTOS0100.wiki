@@ -23,7 +23,11 @@
 
 ### Vaatimusmäärittelytyön tilaaja
 
+Karo Saharinen
+
 ### Vaatimusmäärittelyn toimittaja
+
+Anton Telegey
 
 ## Asiakastarina
 
@@ -44,6 +48,8 @@ Tilaaja
 ![](https://github.com/AntonTelegey/TTOS0100/blob/master/index.png)
 
 ## Asiakaspolku (Customer Journey)
+
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
