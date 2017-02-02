@@ -49,7 +49,7 @@ Tilaaja
 
 ## Asiakaspolku (Customer Journey)
 
-
+![](https://raw.githubusercontent.com/AntonTelegey/TTOS0100/master/asiakaspolku2.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
